@@ -4,6 +4,8 @@ Read the current [BTHWANI engineering instructions](https://github.com/samriqobt
 
 Storefront owns commerce configuration, products, checkout, order intake and commerce-to-logistics workflows. Follow the actual Ember engine and Laravel server contracts. For changes that cross shared UI, API core, dispatch, inventory or finance boundaries, inspect the owning BTHWANI components and affected consumers. Preserve proven behavior, data integrity, tenant isolation, authorization and payment semantics; apply the central risk and authorization rules.
 
+Preserve this repository's existing scoped review restriction: agents must not merge pull requests. Gateway, payment and customer-data changes require independent human review; large rewrites of checkout, order intake or marketplace flows require explicit owner approval. Resolve material conflicts with the central instructions at their owner before the affected action. This is a local restriction, not a separate cross-project policy.
+
 ## Development and verification
 
 - Install using the repository's existing pnpm and Composer manifests and locks. For source integration, use the platform's native package linker and verify the actual loaded modules.
